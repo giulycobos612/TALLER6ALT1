@@ -24,7 +24,7 @@ int main() {
         printf("1. Ver catalogo\n");
         printf("2. Ver total del inventario\n");
         printf("3. Ver precio promedio\n");
-        printf("4. Ver producto mas costoso y mas economico\n");
+        printf("4. Ver producto mas caro y mas economico\n");
         printf("5. Buscar producto por nombre\n");
         printf("0. Salir\n");
         printf("Opcion: ");
@@ -43,7 +43,7 @@ int main() {
             int caro = posicionMasCostoso(preciosProd, cantidadProd);
             int barato = posicionMasEconomico(preciosProd, cantidadProd);
 
-            printf("Mas costoso: %s ($%.2f)\n", nombresProd[caro], preciosProd[caro]);
+            printf("Mas caro: %s ($%.2f)\n", nombresProd[caro], preciosProd[caro]);
             printf("Mas economico: %s ($%.2f)\n", nombresProd[barato], preciosProd[barato]);
 
         } else if (opcion == 5) {
@@ -57,6 +57,9 @@ int main() {
                 printf("No existe.\n");
             else
                 printf("Encontrado: %s - $%.2f\n", nombresProd[pos], preciosProd[pos]);
+
+        } else if (opcion != 0)  {
+            printf("Opcion invalida. Intente otra vez.\n");
         }
 
     } while (opcion != 0);
